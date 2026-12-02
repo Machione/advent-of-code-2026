@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.0](https://github.com/Machione/advent-of-code-2026/compare/v0.1.0...v0.2.0) (2026-12-02)
+
+### Features
+
+* day02 ([#4](https://github.com/Machione/advent-of-code-2026/issues/4)) ([9c5f5de](https://github.com/Machione/advent-of-code-2026/commit/9c5f5def49cc7613e025226cf1751e80a485bcb8))
+
 ## 0.1.0 (2026-12-02)
 
 ### Features
