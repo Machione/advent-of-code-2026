@@ -2,14 +2,17 @@
 
 ## Project Shape
 
-- This is a template repository, not a finished application. Runtime functions
-  are in `src/python_skeleton/main.py`; `src/python_skeleton/__init__.py` is empty.
-- The installed command is configured as `python_skeleton:main`, but the callable
-  currently lives at `python_skeleton.main:main`; align the entry point
-  or re-export it before relying on the command.
-- When instantiating the template, update the distribution name, script
-  entry point, and package directory together. Distribution names may use
-  dashes; the import package uses underscores.
+- Solutions to Advent of Code 2026. Distribution `advent-of-code-2026`,
+  import package `advent_of_code_2026`, console script `aoc`
+  (`advent_of_code_2026.cli:cli`).
+- One module per part: `src/advent_of_code_2026/dayNN/partN.py` defining
+  `solve(data: str)`, tested in `tests/dayNN/test_partN.py`. Puzzle input for
+  each part is `src/advent_of_code_2026/dayNN/inputs/partN.txt`. `aoc DAY` runs
+  both parts on their inputs (or both on `--input PATH`).
+- Pytest uses `--import-mode=importlib` so same-named test files in different
+  day directories don't clash.
+- Every `inputs/` directory is gitignored; never commit puzzle inputs. Use the puzzle's
+  example input in tests instead.
 
 ## Tooling
 
@@ -51,8 +54,7 @@
   `Release-As: x.y.z` in a commit body on `main`.
 - `uv.lock` is bumped in the release PR via an `extra-files` workaround
   (googleapis/release-please#2561); its `jsonpath` references the package
-  name, so update it together with `project.name` when instantiating the
-  template.
+  name, so update it together with `project.name` if that ever changes.
 - The workflow authenticates with a GitHub App: Actions variable
   `RELEASE_APP_CLIENT_ID` and secret `RELEASE_APP_PRIVATE_KEY`. Plain
   `GITHUB_TOKEN` cannot be used because its PRs do not trigger CI.
@@ -80,5 +82,3 @@
 - Format check: `uv run ruff format --check .`
 - Typecheck: `uv run ty check`
 - Tests: `uv run pytest`; focused test: `uv run pytest path/to/test_file.py::test_name`
-- There are no repository-specific Ruff, ty, pytest, or coverage settings;
-  these tools currently use their defaults.

@@ -1,8 +1,6 @@
 # CLI Reference
 
 ::: mkdocs-click
-    :module: python_skeleton.cli
+    :module: advent_of_code_2026.cli
     :command: cli
-    :prog_name: python-skeleton
-    :list_subcommands: True
-    :depth: 1
+    :prog_name: aoc

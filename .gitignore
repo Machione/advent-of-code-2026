@@ -219,3 +219,8 @@ __marimo__/
 
 # Finder
 *.DS_Store
+# Puzzle inputs (Advent of Code asks that these are not shared)
+inputs/
+
+# Puzzle inputs (Advent of Code asks that these are not shared)
+inputs/

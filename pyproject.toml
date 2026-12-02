@@ -1,14 +1,14 @@
 [project]
 authors = [{ name = "Ryan McKeown", email = "ryanmckeown@mail4me.com" }]
 dependencies = ["click>=8.5.0"]
-description = "Add your description here"
-name = "python-skeleton"
+description = "Solutions to Advent of Code 2026"
+name = "advent-of-code-2026"
 readme = "README.md"
 requires-python = ">=3.14"
-version = "0.1.2"
+version = "0.0.0"
 
 [project.scripts]
-python-skeleton = "python_skeleton:cli.cli"
+aoc = "advent_of_code_2026.cli:cli"
 
 [build-system]
 build-backend = "uv_build"
@@ -46,11 +46,11 @@ extend-select = ["ANN", "N818"]
 split-on-trailing-comma = false
 
 [tool.pytest.ini_options]
-addopts = "--doctest-modules --doctest-glob=*.md --ignore=docs/scripts --ignore=site --cov"
+addopts = "--doctest-modules --doctest-glob=*.md --ignore=docs/scripts --ignore=site --cov --import-mode=importlib"
 
 [tool.coverage.run]
 branch = true
-source_pkgs = ["python_skeleton"]
+source_pkgs = ["advent_of_code_2026"]
 
 [tool.coverage.report]
 exclude_lines = ["if __name__ == .__main__."]
