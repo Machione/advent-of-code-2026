@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/Machione/advent-of-code-2026/compare/v0.2.0...v0.2.1) (2026-12-02)
+
+
+### Documentation
+
+* Remove placeholder documentation ([#6](https://github.com/Machione/advent-of-code-2026/issues/6)) ([178d10a](https://github.com/Machione/advent-of-code-2026/commit/178d10ad20a8a9baa758b32f7b46c9c66ecc9290))
+
 ## [0.2.0](https://github.com/Machione/advent-of-code-2026/compare/v0.1.0...v0.2.0) (2026-12-02)
 
 ### Features
