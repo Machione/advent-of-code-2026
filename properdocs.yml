@@ -1,5 +1,5 @@
-site_name: Python Skeleton
-site_description: Add your description here
+site_name: Advent of Code 2026
+site_description: Solutions to Advent of Code 2026
 # site_url: something
 
 theme:

@@ -3,13 +3,13 @@
   "packages": {
     ".": {
       "release-type": "python",
-      "package-name": "python-skeleton",
+      "package-name": "advent-of-code-2026",
       "include-component-in-tag": false,
       "extra-files": [
         {
           "path": "uv.lock",
           "type": "toml",
-          "jsonpath": "$.package[?(@.name.value=='python-skeleton')].version"
+          "jsonpath": "$.package[?(@.name.value=='advent-of-code-2026')].version"
         }
       ]
     }

@@ -1,6 +1,59 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.14"
+
+[[package]]
+name = "advent-of-code-2026"
+version = "0.0.0"
+source = { editable = "." }
+dependencies = [
+    { name = "click" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "docformatter" },
+    { name = "google-yamlfmt" },
+    { name = "pytest" },
+    { name = "pytest-cov" },
+    { name = "ruff" },
+    { name = "rumdl" },
+    { name = "taplo" },
+    { name = "ty" },
+    { name = "yamllint" },
+]
+docs = [
+    { name = "mkdocs-autoapi" },
+    { name = "mkdocs-click" },
+    { name = "mkdocs-include-markdown-plugin" },
+    { name = "mkdocs-shadcn" },
+    { name = "mkdocstrings-python" },
+    { name = "properdocs" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "click", specifier = ">=8.5.0" }]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "docformatter", specifier = ">=1.7.8" },
+    { name = "google-yamlfmt", specifier = ">=0.21.0" },
+    { name = "pytest", specifier = ">=9.1.1" },
+    { name = "pytest-cov", specifier = ">=7.1.0" },
+    { name = "ruff", specifier = ">=0.16.7" },
+    { name = "rumdl", specifier = ">=0.2.73" },
+    { name = "taplo", specifier = ">=0.9.3" },
+    { name = "ty", specifier = ">=0.0.81" },
+    { name = "yamllint", specifier = ">=1.38.0" },
+]
+docs = [
+    { name = "mkdocs-autoapi", specifier = ">=0.4.1" },
+    { name = "mkdocs-click", specifier = ">=0.9.0" },
+    { name = "mkdocs-include-markdown-plugin", specifier = ">=7.3.0" },
+    { name = "mkdocs-shadcn", specifier = ">=0.12.1" },
+    { name = "mkdocstrings-python", specifier = ">=2.0.8" },
+    { name = "properdocs", specifier = ">=1.6.7" },
+]
 
 [[package]]
 name = "bottle"
@@ -603,59 +656,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/66/c0/0c8b6ad9f17a802ee498c46e004a0eb49bc148f2fd230864601a86dcf6db/python-dateutil-2.9.0.post0.tar.gz", hash = "sha256:37dd54208da7e1cd875388217d5e00ebd4179249f90fb72437e91a35459a0ad3", size = 342432, upload-time = "2024-03-01T18:36:20.211Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl", hash = "sha256:a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427", size = 229892, upload-time = "2024-03-01T18:36:18.57Z" },
-]
-
-[[package]]
-name = "python-skeleton"
-version = "0.1.2"
-source = { editable = "." }
-dependencies = [
-    { name = "click" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "docformatter" },
-    { name = "google-yamlfmt" },
-    { name = "pytest" },
-    { name = "pytest-cov" },
-    { name = "ruff" },
-    { name = "rumdl" },
-    { name = "taplo" },
-    { name = "ty" },
-    { name = "yamllint" },
-]
-docs = [
-    { name = "mkdocs-autoapi" },
-    { name = "mkdocs-click" },
-    { name = "mkdocs-include-markdown-plugin" },
-    { name = "mkdocs-shadcn" },
-    { name = "mkdocstrings-python" },
-    { name = "properdocs" },
-]
-
-[package.metadata]
-requires-dist = [{ name = "click", specifier = ">=8.5.0" }]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "docformatter", specifier = ">=1.7.8" },
-    { name = "google-yamlfmt", specifier = ">=0.21.0" },
-    { name = "pytest", specifier = ">=9.1.1" },
-    { name = "pytest-cov", specifier = ">=7.1.0" },
-    { name = "ruff", specifier = ">=0.16.7" },
-    { name = "rumdl", specifier = ">=0.2.73" },
-    { name = "taplo", specifier = ">=0.9.3" },
-    { name = "ty", specifier = ">=0.0.81" },
-    { name = "yamllint", specifier = ">=1.38.0" },
-]
-docs = [
-    { name = "mkdocs-autoapi", specifier = ">=0.4.1" },
-    { name = "mkdocs-click", specifier = ">=0.9.0" },
-    { name = "mkdocs-include-markdown-plugin", specifier = ">=7.3.0" },
-    { name = "mkdocs-shadcn", specifier = ">=0.12.1" },
-    { name = "mkdocstrings-python", specifier = ">=2.0.8" },
-    { name = "properdocs", specifier = ">=1.6.7" },
 ]
 
 [[package]]
