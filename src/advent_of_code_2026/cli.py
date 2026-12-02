@@ -18,8 +18,9 @@ import click
 def cli(day: int, input_path: Path | None, part: int | None) -> None:
     """Run the solution for DAY.
 
-    Each part lives in ``advent_of_code_2026/dayNN/partN.py`` and defines
-    ``solve(data: str)``, with its input in ``dayNN/inputs/partN.txt``.
+    Each part lives in ``advent_of_code_2026/dayNN/partN.py`` and
+    defines ``solve(data: str)``, with its input in
+    ``dayNN/inputs/partN.txt``.
     """
     for p in (part,) if part else (1, 2):
         path = input_path or Path(__file__).parent / f"day{day:02}/inputs/part{p}.txt"
